@@ -2,9 +2,9 @@
 
 A color token studio with live contrast analysis, accessible color suggestions and CSS export.
 
-[Run locally](#run-locally) · [CI results](https://github.com/Anhvu1107/inkpair-studio/actions/workflows/check.yml) · [Business rules](src/domain.ts) · [API tests](test/api.test.ts)
+[Explore Inkpair](https://anhvu1107.github.io/inkpair-studio/) · [Run locally](#run-locally) · [CI results](https://github.com/Anhvu1107/inkpair-studio/actions/workflows/check.yml) · [Business rules](src/domain.ts) · [API tests](test/api.test.ts)
 
-[![Public overview](docs/landing.png)](#run-locally)
+[![Interactive Inkpair overview](docs/landing.png)](https://anhvu1107.github.io/inkpair-studio/)
 
 ## Inside the workspace
 
@@ -14,7 +14,7 @@ A color token studio with live contrast analysis, accessible color suggestions a
 
 Enter #000 and #fff into the HEX fields. The result should read 21.00:1. Customize the preview text, save a pair and copy the address to share the two colors.
 
-Select the primary action on the overview to open the application, then create an account with an email and password to get your own private workspace. Save a change, sign out, restart the server and sign in again. The same SQLite file retains your changes.
+When running locally, select the primary action on the overview to open the application, then create an account with an email and password to get your own private workspace. Save a change, sign out, restart the server and sign in again. The same SQLite file retains your changes.
 
 [Sign-in preview](docs/login.png) · [Workspace isolation tests](test/email.test.ts) · [Persistence check](test/restart.mjs)
 

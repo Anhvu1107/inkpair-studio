@@ -19,7 +19,8 @@ const vi = params.has("lang")
     navigator.language.startsWith("vi");
 const t = (en: string, vn: string) => (vi ? vn : en);
 document.documentElement.lang = t("en", "vi");
-const guide = "https://github.com/Anhvu1107/inkpair-studio#run-locally";
+const source = "https://github.com/Anhvu1107/inkpair-studio";
+const guide = source + "#run-locally";
 const publicPage = import.meta.env.MODE === "overview";
 const enter = publicPage
   ? guide
@@ -30,7 +31,7 @@ const flip = () => {
   location.assign(url);
 };
 const product = "Inkpair";
-const openText = t("Launch studio", "Vào phòng màu");
+const openText = t("Launch studio", "Mở bảng màu");
 function Action() {
   return (
     <a className="action" data-open href={enter}>
@@ -59,7 +60,7 @@ function Header() {
           >
             {t("VI", "EN")}
           </button>
-          <a className="sign" href={enter}>
+          <a className="sign" href={publicPage ? source : enter}>
             {publicPage ? t("Source", "Mã nguồn") : t("Sign in", "Đăng nhập")}
             <ArrowUpRight size={16} />
           </a>
@@ -75,7 +76,7 @@ function Foot() {
       <span>
         {t("Interactive preview · Sample data", "Xem thử · Dữ liệu mẫu")}
       </span>
-      <a href={guide}>
+      <a href={source}>
         GitHub <ArrowUpRight size={15} />
       </a>
     </footer>
@@ -99,7 +100,7 @@ function Landing() {
             </div>
           </div>
           <div className="intro">
-            <h1>{t("Color you can read.", "Đọc rõ từng màu.")}</h1>
+            <h1>{t("Color you can read.", "Phối màu cho chữ dễ đọc.")}</h1>
             <p>
               {t(
                 "Pair text with a background, check the contrast and save your favorite combinations as CSS variables.",
