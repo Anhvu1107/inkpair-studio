@@ -1,0 +1,9 @@
+[
+  {
+    "slug": "inkpair-studio",
+    "name": "Inkpair",
+    "key": "palettes",
+    "description": "A color token studio with live contrast analysis, accessible color suggestions and CSS export.",
+    "source": "https://github.com/Anhvu1107/inkpair-studio"
+  }
+]
